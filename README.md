@@ -236,4 +236,4 @@ This project is for educational/portfolio purposes.
 
 ---
 
-<p align="center">Built with ❤️ using the MERN stack</p>
+<p align="center">Built with ❤️ using the MERN by Somya Ramanstack</p>
